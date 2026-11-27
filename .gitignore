@@ -1,0 +1,6 @@
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+DerivedData/
+.DS_Store
